@@ -24,3 +24,6 @@ override.tf.json
 
 # Local backend configuration
 *.tfbackend
+
+# Local S3 backend configuration
+backend.hcl
